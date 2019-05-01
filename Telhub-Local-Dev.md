@@ -1,4 +1,4 @@
-# Telhub Local Dev
+# Setup
 ## Windows Prerequisites 
 ### git bash
 https://git-scm.com/downloads
