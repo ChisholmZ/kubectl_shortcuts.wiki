@@ -76,4 +76,4 @@ use `kg` to see the pods that have been built
 
 use `dk b` to bash into the pod `dk root` will bash into the root user
 
-other commands and shortcuts can be found in the [README](https://github.com/ChisholmZ/kubectl_shortcuts) of this repo
+other commands and shortcuts can be found in the [README](https://github.com/ChisholmZ/kubectl_shortcuts#readme) of this repo
