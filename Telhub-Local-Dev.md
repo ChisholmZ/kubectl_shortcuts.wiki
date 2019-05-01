@@ -1,15 +1,22 @@
 # Setup
+## Mac Prerequisites
+## homebrew
+https://brew.sh/
+
 ## Windows Prerequisites 
 ### git bash
 https://git-scm.com/downloads
 
 ### chocolaty 
-chocolaty https://chocolatey.org/ 
+https://chocolatey.org/ 
 
 ## Install Docker
 https://www.docker.com/
 
 ## Install maven  
+
+### Mac
+`brew install maven`
 
 ### Windows
 `choco install maven`
@@ -32,6 +39,9 @@ export PATH
 ``` 
 
 ## Install Helm
+
+### Mac
+`brew install kubernetes-helm`
 
 ### Windows
 `choco install kubernetes-helm`
