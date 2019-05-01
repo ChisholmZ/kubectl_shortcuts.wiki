@@ -75,3 +75,5 @@ cd into the service you would like to build and type `build_pod`
 use `kg` to see the pods that have been built
 
 use `dk b` to bash into the pod `dk root` will bash into the root user
+
+other commands and shortcuts can be found in the README of this repo
