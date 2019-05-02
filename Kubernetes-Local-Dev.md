@@ -52,7 +52,7 @@ export PATH
 ### both
 `helm init`
 
-# Add this repo to your path
+## Add this repo to your path
 in bash type `vi ~/.profile` and paste the following.
 
 ```PATH=$PATH:PATH_TO_THIS_REPO```
