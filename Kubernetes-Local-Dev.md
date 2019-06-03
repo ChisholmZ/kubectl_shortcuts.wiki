@@ -87,7 +87,7 @@ Any time you change the *secrets.yaml* or *config.yaml* run `config_context` to 
 To use a local database you can install mysql / mariadb on your system. Use `ipconfig` (windows) or `ifconfig` (Mac, *NIX) to find your ip address. Put this ip address in your *config.yaml* and run `config_context` 
 
 ## Build Pod
-cd into the service you would like to build and type `build_pod`
+In your termainl, go to the directory for the service that you would like to build and type `build_pod`
 
 use `kg` to see the pods that have been built
 
