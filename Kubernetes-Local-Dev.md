@@ -79,6 +79,13 @@ In the devops repo, copy *dev-telhub* to *local* and change the *secrets/secrets
 
 In your bash program type `config_context create`
 
+## Update Context
+Any time you change the *secrets.yaml* or *config.yaml* run `config_context` to update the context values in your local namespace and then rebuild the pod(s) that it affects.
+
+# local database 
+
+To use a local database you can install mysql / mariadb on your system. Use `ipconfig` (windows) or `ifconfig` (Mac, *NIX) to find your ip address. Put this ip address in your *config.yaml* and run `config_context` 
+
 ## Build Pod
 cd into the service you would like to build and type `build_pod`
 
