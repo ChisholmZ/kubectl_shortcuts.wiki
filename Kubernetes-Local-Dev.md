@@ -82,12 +82,18 @@ In your bash program type `config_context create`
 ## Update Context
 Any time you change the *secrets.yaml* or *config.yaml* run `config_context` to update the context values in your local namespace and then rebuild the pod(s) that it affects.
 
-# local database 
+# Local Database 
 
 To use a local database you can install mysql / mariadb on your system. Use `ipconfig` (windows) or `ifconfig` (Mac, *NIX) to find your ip address. Put this ip address in your *config.yaml* and run `config_context` 
 
+# Local SQS with eleasticmq
+
+Checkout the following repo, build the pod and use `kubectl get service` to see the service and get the cluseter ip to set the urls in your config.yaml
+ 
+https://github.com/ChisholmZ/eleasticmq 
+
 ## Build Pod
-In your termainl, go to the directory for the service that you would like to build and type `build_pod`
+In your terminal, go to the directory for the service that you would like to build and type `build_pod`
 
 use `kg` to see the pods that have been built
 
