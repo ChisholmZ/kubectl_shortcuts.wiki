@@ -88,7 +88,7 @@ To use a local database you can install mysql / mariadb on your system. Use `ipc
 
 # Local SQS with eleasticmq
 
-Checkout the following repo, build the pod and use `kubectl get service` to see the service and get the cluseter ip to set the urls in your config.yaml
+Checkout the following repo, build the pod and use `kubectl get service` to see the service and get the cluster ip to set the urls in your config.yaml
  
 https://github.com/ChisholmZ/eleasticmq 
 
